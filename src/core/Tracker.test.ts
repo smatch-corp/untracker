@@ -52,7 +52,7 @@ describe('init', () => {
     });
 
     expect(() => createTracker(() => [provider, duplicatedProvider])).toThrowErrorMatchingInlineSnapshot(
-      '"Provider name \\"foo\\" is already in use. Provider names must be unique."',
+      `[Error: Provider name "foo" is already in use. Provider names must be unique.]`,
     );
   });
 
